@@ -1,20 +1,20 @@
 {
-  "name": "pytest_describe",
-  "package": "pytest-describe",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_describe — مكتبة pytest_describe للغة APL للغة APL",
-  "description": "مكتبة pytest_describe للغة APL. كلمات عربية للغة APL تلف حزمة pytest_describe.",
-  "entry": "pytest_describe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-describe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_describe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_describe"
+ "name": "pytest_describe",
+ "package": "pytest-describe",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_describe للغة APL",
+ "description": "مكتبة pytest_describe للغة APL. كلمات عربية للغة APL تلف حزمة pytest_describe.",
+ "entry": "pytest_describe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-describe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_describe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_describe"
 }
